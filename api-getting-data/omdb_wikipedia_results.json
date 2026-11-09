@@ -1,0 +1,92 @@
+[
+  {
+    "input_title": "Parasite",
+    "input_year": "2019",
+    "omdb_title": "Parasite",
+    "director": "Bong Joon Ho",
+    "country": "South Korea",
+    "wiki_title": "Parasite (2019 film)",
+    "language_link_count": 74,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Dune",
+    "input_year": "2021",
+    "omdb_title": "Dune",
+    "director": "Denis Villeneuve",
+    "country": "Canada, United States",
+    "wiki_title": "Dune (2021 film)",
+    "language_link_count": 61,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Dune",
+    "input_year": "1984",
+    "omdb_title": "Dune",
+    "director": "David Lynch",
+    "country": "United States, Mexico",
+    "wiki_title": "Dune (1984 film)",
+    "language_link_count": 51,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Crash",
+    "input_year": "2004",
+    "omdb_title": "Crash",
+    "director": "David Moore",
+    "country": "Australia",
+    "wiki_title": "Crash (2004 film)",
+    "language_link_count": 56,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Roma",
+    "input_year": "2018",
+    "omdb_title": "Roma",
+    "director": "Alfonso Cuarón",
+    "country": "Mexico, United States",
+    "wiki_title": "Roma (2018 film)",
+    "language_link_count": 50,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Seven Samurai",
+    "input_year": "1954",
+    "omdb_title": "Seven Samurai (1954)",
+    "director": "N/A",
+    "country": "N/A",
+    "wiki_title": "Seven Samurai",
+    "language_link_count": 63,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Pather Panchali",
+    "input_year": "1955",
+    "omdb_title": "Pather Panchali",
+    "director": "Satyajit Ray",
+    "country": "India",
+    "wiki_title": "Pather Panchali",
+    "language_link_count": 39,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Atlantics",
+    "input_year": "2019",
+    "omdb_title": "Atlantics",
+    "director": "Mati Diop",
+    "country": "France, Senegal, Belgium",
+    "wiki_title": "Atlantics",
+    "language_link_count": 26,
+    "match_status": "matched"
+  },
+  {
+    "input_title": "Qzxv Nonexistent Film",
+    "input_year": "1999",
+    "omdb_title": null,
+    "director": null,
+    "country": null,
+    "wiki_title": null,
+    "language_link_count": null,
+    "match_status": "omdb_not_found"
+  }
+]
